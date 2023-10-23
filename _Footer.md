@@ -2,5 +2,5 @@
 ***
 IES Los Sauces- Dpto de Informática
 Ciclo Formativo de Grado Superior Desarrollo de Aplicaciones Web
-Curso 2022-2023
+Curso 2023-2024
 ***
