@@ -1,6 +1,6 @@
 # Bienvenidos a Despliegue de Aplicaciones Web - wiki!
 
-* Instalación y configuración de una máquina virtual Ubuntu Server 20.04LTS
+* Instalación y configuración de una máquina virtual Ubuntu Server 22.04LTS
 * Instalación, Configuración y Documentación del Entorno de Desarrollo y del Entorno de Explotación.
 ## ESTÁNDARES DE DESARROLLO 
 **Datos del alumno**
@@ -23,9 +23,9 @@ Nombre de la aplicación: 2XXMMMMNombreAplicación
 * Servidor de desarrollo
 * DAW-USED
 * 192.168.20.19
-* [Servidor DAW-USED intranet http://daw-used.sauces.local](http://daw-used.sauces.local/ "http://daw-used.sauces.local")
+* [Servidor DAW-USED intranet http://daw-used.isauces.local](http://daw-used.isauces.local/ "http://daw-used.isauces.local")
 * Máquina virtualizada en proxmox
-* Ubuntu Server 16.04.1 LST
+* Ubuntu Server 22.04.1 LST
 
 ***
 
@@ -40,7 +40,7 @@ Nombre de la aplicación: 2XXMMMMNombreAplicación
 
 ### Cuenta de administración de mySQL
 El usaurio **adminsql / paso**
-[ http://daw-used.sauces.local/phpmyadmin](http://daw-used.sauces.local/phpmyadmin/ "http://daw-used.sauces.local/phpmyadmin")
+[ http://daw-used.isauces.local/phpmyadmin](http://daw-used.isauces.local/phpmyadmin/ "http://daw-used.isauces.local/phpmyadmin")
 > Con esta cuenta un alumno puede administrar las bases de datos de todo el equipo de desarrollo
 > El alumno debe utilizar esta cuenta para ejecutar los scripts contra el servidor de mySQL desde NetBeans
 
